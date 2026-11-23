@@ -63,6 +63,27 @@ Short on protein at night? Add 1 scoop of whey (~120 kcal, 24 g). The other opti
 
 **Rest days:** swap this meal for 250 g Greek yogurt + fruit, or a whey shake (~250 kcal / 25–40 g).
 
+## Camp version (canteen, 3 main meals a day)
+Same targets: ~2,300 kcal, 170–185 g protein. The canteen replaces breakfast, lunch and the home meal; whey replaces the after-gym meal.
+
+**Every canteen meal: one plate, built in this order**
+1. **Protein first:** 1.5–2 palm-sized portions of grilled/baked chicken, meat or fish, or 3–4 eggs at breakfast. Choose grilled or baked over fried.
+2. **Half the plate vegetables or salad.** Dressing: about 1 tablespoon.
+3. **Carbs:** 1 cupped hand of rice/pasta/potatoes, or 1 bread. Not both.
+4. **One plate. Seconds only of vegetables or protein.**
+
+| Meal | Target | Example |
+|---|---|---|
+| Breakfast | ~450 kcal / 35–40 g | 3–4 eggs (boiled/omelette) + 1 bread or oats + fruit + yogurt if offered |
+| Lunch | ~650 kcal / 45–50 g | Grilled chicken/meat + rice (1 cupped hand) + salad |
+| Dinner | ~650 kcal / 45–50 g | Same plate rule. Legume dishes need a protein portion on the side |
+| Whey after training | ~150 kcal / 25–30 g | 1 scoop with water. Bring the tub and a shaker; no fridge needed |
+| Sweet | ~150–200 kcal | One small canteen dessert after lunch or dinner, not both |
+
+**Buffet traps:** fried items, creamy sauces, juice, bread baskets, and taking a "bit of everything". Juice → water or diet soft drink.
+**Logging in MyFitnessPal:** log by portion: one palm of chicken ≈ 100–120 g cooked, one cupped hand of rice ≈ 150 g cooked. Rough is fine.
+**Bring from home:** whey + shaker, a 1 L water bottle, 2 kiwis or prunes a day for constipation if the canteen fruit is limited.
+
 ## Sweets
 One planned sweet a day (~150–200 kcal): 1–2 date biscuits, a small piece of chocolate, or a small dessert. Eat it **after a meal**, never on an empty stomach.
 
@@ -86,5 +107,6 @@ One restaurant meal a week fits. On that day, keep breakfast and lunch protein-h
 - **Adjust only after 2 full weeks of weigh-ins** (rules in `plan.md`).
 
 ## Changelog
+- 2026-11-23: Added camp version (canteen, 3 meals + whey).
 - 2026-11-10: Added default day for MyFitnessPal and carb rules.
 - 2026-11-09: Created from the profile (schedule, sample day, drinks, protein foods).
