@@ -75,6 +75,26 @@ Effort for every set: **RPE 7–8**, meaning you could still do 2–3 more reps.
 | McGill curl-up | 3 x 8, 8 s holds | Core |
 | Wrist curl + reverse wrist curl | 2 x 15 each | Forearms. Do the reverse curl with light dumbbells (2–5 kg), not the straight bar |
 
+## Camp gym version (from next week)
+Equipment (user's description, 2026-11-23): Smith machine, dumbbells up to ~25 kg, combined pulley/chest machine, barbells, treadmill, bike. Assumed: a bench. To confirm: does the combined machine have a low pulley, and is there a pull-up bar?
+
+| Plan exercise | Camp swap | Why |
+|---|---|---|
+| Leg press (Lower A) | Goblet squat 25 kg, 3 s down, 3 x 12–15 | Dumbbells top out at 25 kg: slow tempo + reps replace load. No spinal loading |
+| Hip thrust | Smith machine hip thrust | |
+| Bulgarian split squat | Same, dumbbells | |
+| Lying leg curl | Low-pulley cable leg curl (ankle strap); no low pulley → towel/slider leg curl on the floor | No leg curl machine |
+| Lat pulldown / pull-up | Pulldown on the combined machine | |
+| Incline / flat DB press | 25 kg dumbbells, 3 x 12–15; past that → Smith machine press | 25 kg cap |
+| Rows, shoulder press, lateral raise | Same, dumbbells | |
+| Cable curl / pushdown | Combined machine pulley if it has one; otherwise DB curl + overhead DB triceps extension | |
+| Face pull | Combined machine high pulley with rope; otherwise bent-over DB rear-delt fly | |
+| Pallof press | Combined machine pulley; otherwise a resistance band | |
+| Cable pull-through (Lower B) | Low pulley if available; otherwise B-stance Smith hip thrust | |
+| Leg extension | Light heels-elevated goblet squat, 2 x 15 | |
+| Dead hang | Pull-up bar if there is one; otherwise heavy DB hold, 3 x 30 s | |
+| Cardio | Treadmill and bike, same plan | |
+
 ## Bodyweight circuit (Lower B finisher)
 3 rounds (4 in weeks 3–4), 60 s rest between rounds:
 | Move | Reps | Low-impact swap for tight-back days |
@@ -123,6 +143,7 @@ See `diet.md`: targets, meal options, plate rule, and constipation steps.
 
 ## Changelog
 - 2026-10-30: Block 1 created from the completed profile.
+- 2026-11-23: Added the camp gym swap table (dumbbells capped at ~25 kg, no leg machines).
 - 2026-11-10: Added a 10–15 min walk after lunch.
 - 2026-11-10: Fixed weekly layout (work week Sun–Thu, gym Sun/Mon/Wed/Thu, Sat run, steps target). Calories unchanged: no 2-week weight trend yet.
 - 2026-11-09: Nutrition moved to `diet.md`.
