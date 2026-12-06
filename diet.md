@@ -72,7 +72,7 @@ Same targets: ~2,300 kcal, 170–185 g protein. The canteen replaces breakfast, 
 | 06:30–07:30 | Weigh-in first, then breakfast |
 | 11:30–12:15 | Lunch, then a 10–15 min walk |
 | 14:00–16:30 | Training (at least ~2 h after lunch) |
-| Right after training | Whey, 1 scoop with water |
+| Right after training | Whey, or 1 Greek yogurt (180 g, 0%) + 1 fruit |
 | 17:30–18:30 | Dinner, then the sweet if you didn't have one at lunch |
 | After dinner | Nothing except water, tea, black coffee or diet soft drinks |
 
@@ -87,7 +87,7 @@ Same targets: ~2,300 kcal, 170–185 g protein. The canteen replaces breakfast, 
 | Breakfast | ~450 kcal / 35–40 g | 3–4 eggs (boiled/omelette) + 1 bread or oats + fruit + yogurt if offered |
 | Lunch | ~650 kcal / 45–50 g | Grilled chicken/meat + rice (1 cupped hand) + salad |
 | Dinner | ~650 kcal / 45–50 g | Same plate rule. Legume dishes need a protein portion on the side |
-| Whey after training | ~150 kcal / 25–30 g | 1 scoop with water. Bring the tub and a shaker; no fridge needed |
+| After training | ~150 kcal / 18–30 g | 1 scoop whey with water. Until you have whey: 1 Greek yogurt 180 g 0% (~100 kcal, ~18 g) + 1 fruit |
 | Sweet | ~150–200 kcal | One small canteen dessert after lunch or dinner, not both |
 
 **Buffet traps:** fried items, creamy sauces, juice, bread baskets, and taking a "bit of everything". Juice → water or diet soft drink.
@@ -117,6 +117,7 @@ One restaurant meal a week fits. On that day, keep breakfast and lunch protein-h
 - **Adjust only after 2 full weeks of weigh-ins** (rules in `plan.md`).
 
 ## Changelog
+- 2026-12-06: Greek yogurt as the after-training option until whey is available.
 - 2026-12-06: Camp day timings from canteen hours and planned 14:00–15:00 training.
 - 2026-11-23: Added camp version (canteen, 3 meals + whey).
 - 2026-11-10: Added default day for MyFitnessPal and carb rules.
