@@ -66,6 +66,16 @@ Short on protein at night? Add 1 scoop of whey (~120 kcal, 24 g). The other opti
 ## Camp version (canteen, 3 main meals a day)
 Same targets: ~2,300 kcal, 170–185 g protein. The canteen replaces breakfast, lunch and the home meal; whey replaces the after-gym meal.
 
+**Camp day (canteen hours: breakfast 05:00–08:30, lunch 11:30–12:30, dinner 17:00–20:30)**
+| Time | What |
+|---|---|
+| 06:30–07:30 | Weigh-in first, then breakfast |
+| 11:30–12:15 | Lunch, then a 10–15 min walk |
+| 14:00–16:30 | Training (at least ~2 h after lunch) |
+| Right after training | Whey, 1 scoop with water |
+| 17:30–18:30 | Dinner, then the sweet if you didn't have one at lunch |
+| After dinner | Nothing except water, tea, black coffee or diet soft drinks |
+
 **Every canteen meal: one plate, built in this order**
 1. **Protein first:** 1.5–2 palm-sized portions of grilled/baked chicken, meat or fish, or 3–4 eggs at breakfast. Choose grilled or baked over fried.
 2. **Half the plate vegetables or salad.** Dressing: about 1 tablespoon.
@@ -107,6 +117,7 @@ One restaurant meal a week fits. On that day, keep breakfast and lunch protein-h
 - **Adjust only after 2 full weeks of weigh-ins** (rules in `plan.md`).
 
 ## Changelog
+- 2026-12-06: Camp day timings from canteen hours and planned 14:00–15:00 training.
 - 2026-11-23: Added camp version (canteen, 3 meals + whey).
 - 2026-11-10: Added default day for MyFitnessPal and carb rules.
 - 2026-11-09: Created from the profile (schedule, sample day, drinks, protein foods).

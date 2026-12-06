@@ -26,8 +26,8 @@
 - Minutes per session **(required)**: up to 120 stated; plan core sessions at ~75 min, extras optional
 - Equipment / location **(required)**: desert field camp since ~end of Nov 2026. Camp gym (photos 2026-12-06): Smith machine, adjustable benches, Inspire M5 multi-gym with leg extension/curl attachment and pulleys, cable attachments, power tower, hex dumbbells (units to check), barbells, EZ bar, kettlebells, treadmill, bike.
 - Diet constraints: halal; no allergies; no current diet; not tracking calories. Occasional constipation.
-- Daily schedule: wake 07:00, work 08:00–17:00, gym in the evening after the 17:00 meal.
-- Food at camp: canteen, 3 main meals a day, different dishes. The chef offered to prepare diet food on request (no gram-level portions). User has a coffee scale. Meal times, fridge access: unknown.
+- Daily schedule (camp): flexible working hours for now; plans to train at 14:00–15:00. (Before camp: work 08:00–17:00 Sun–Thu.)
+- Food at camp: canteen, 3 main meals a day, different dishes. The chef offered to prepare diet food on request (no gram-level portions). User has a coffee scale. Canteen hours: breakfast 05:00–08:30, lunch 11:30–12:30, dinner 17:00–20:30. Fridge access: unknown.
 - Food at work: can bring food from home; kitchen/food facilities available at work (second floor). Exact setup (fridge, microwave, cafeteria) to confirm.
 - Sample day (2026-11-08, training day): nothing until 13:30 (apple), skipped breakfast for a fasted weigh-in; 17:00 home-cooked fava beans; 2 homemade date biscuits; after gym: chicken breast + 2 whole-grain toast + ketchup + a little mayo. Est. ~1,300–1,600 kcal, ~70–90 g protein.
 - Night before (2026-11-07): kebab with rice + apple pie with ice cream (restaurant). Est. ~1,500–2,000 kcal for that meal.
