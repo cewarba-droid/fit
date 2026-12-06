@@ -75,25 +75,30 @@ Effort for every set: **RPE 7–8**, meaning you could still do 2–3 more reps.
 | McGill curl-up | 3 x 8, 8 s holds | Core |
 | Wrist curl + reverse wrist curl | 2 x 15 each | Forearms. Do the reverse curl with light dumbbells (2–5 kg), not the straight bar |
 
-## Camp gym version (from next week)
-Equipment (user's description, 2026-11-23): Smith machine, dumbbells up to ~25 kg, combined pulley/chest machine, barbells, treadmill, bike. Assumed: a bench. To confirm: does the combined machine have a low pulley, and is there a pull-up bar?
+## Camp gym version (from 2026-12-06 photos)
+Equipment: Smith machine (Body Solid) + adjustable benches, Inspire M5 multi-gym (high pulley, low row station, chest press/fly arm, leg extension/leg curl attachment, two stacks), cable attachments (lat bar, straight bar, rope, V-bar, EZ bar, handles), power tower (pull-up handles, knee raise, dips), hex dumbbell rack (check kg or lb), barbells, EZ bar, plates, kettlebells (10–16 kg+), treadmill, bike.
 
-| Plan exercise | Camp swap | Why |
-|---|---|---|
-| Leg press (Lower A) | Goblet squat 25 kg, 3 s down, 3 x 12–15 | Dumbbells top out at 25 kg: slow tempo + reps replace load. No spinal loading |
-| Hip thrust | Smith machine hip thrust | |
-| Bulgarian split squat | Same, dumbbells | |
-| Lying leg curl | Low-pulley cable leg curl (ankle strap); no low pulley → towel/slider leg curl on the floor | No leg curl machine |
-| Lat pulldown / pull-up | Pulldown on the combined machine | |
-| Incline / flat DB press | 25 kg dumbbells, 3 x 12–15; past that → Smith machine press | 25 kg cap |
-| Rows, shoulder press, lateral raise | Same, dumbbells | |
-| Cable curl / pushdown | Combined machine pulley if it has one; otherwise DB curl + overhead DB triceps extension | |
-| Face pull | Combined machine high pulley with rope; otherwise bent-over DB rear-delt fly | |
-| Pallof press | Combined machine pulley; otherwise a resistance band | |
-| Cable pull-through (Lower B) | Low pulley if available; otherwise B-stance Smith hip thrust | |
-| Leg extension | Light heels-elevated goblet squat, 2 x 15 | |
-| Dead hang | Pull-up bar if there is one; otherwise heavy DB hold, 3 x 30 s | |
-| Cardio | Treadmill and bike, same plan | |
+| Plan exercise | Camp version |
+|---|---|
+| Leg press (Lower A) | Goblet squat, heels on a plate, 3 s down. Past the heaviest dumbbell → Smith machine split squat |
+| Hip thrust | Smith machine hip thrust, bar padded |
+| Leg curl | M5 leg curl attachment |
+| Leg extension (Lower B) | M5 leg extension attachment |
+| Lat pulldown | M5 high pulley, lat bar |
+| Chest-supported row | M5 seated low row (V-bar), or DB row on the incline bench |
+| Pull-up | Power tower. Can't do 6 reps: M5 pulldown instead |
+| Dead hang | Power tower handles |
+| Incline / flat DB press | Dumbbells; past the heaviest pair → Smith press or M5 chest press |
+| Cable curl / pushdown / face pull / Pallof / pull-through | M5 pulleys with the EZ bar, rope and handles |
+| Farmer / suitcase carry | Dumbbells or kettlebells |
+| Cardio | Bike first. Treadmill only after the running return test below |
+
+## Return block (week of 2026-12-06): after ~2 weeks ill + left foot injury
+- **Stop and see a doctor first** if: pain on one spot of a foot bone, swelling, limping when walking, pain at night, or numbness/tingling in the foot. Also no training with fever, chest pain, palpitations or unusual breathlessness.
+- Lifting: **2 sets instead of 3**, about **70% of the old weights** (RPE 6, 4 reps left). Back to 3 sets at the old weights the week after if nothing flares.
+- Lower-body days: skip the Bulgarian split squat, step-ups and carries while the foot hurts. Machines, Smith hip thrust and seated work are fine if pain-free.
+- No bodyweight circuit (jumping) and **no running** this week. Cardio = bike, 20 min easy, only if the foot is pain-free on it.
+- **Running return test** (all pain-free, foot pain 0/10 the next morning): 30 min brisk walk → 10 single-leg hops on the left foot → then run/walk: 1 min run / 1 min walk x 10. Rebuild from there.
 
 ## Bodyweight circuit (Lower B finisher)
 3 rounds (4 in weeks 3–4), 60 s rest between rounds:
@@ -143,6 +148,7 @@ See `diet.md`: targets, meal options, plate rule, and constipation steps.
 
 ## Changelog
 - 2026-10-30: Block 1 created from the completed profile.
+- 2026-12-06: Camp swap table rebuilt from gym photos (leg curl/extension, pulleys and power tower available). Return block added: ~2 weeks ill, 10 km race, left foot injury (log 11-22 → 12-05).
 - 2026-11-23: Added the camp gym swap table (dumbbells capped at ~25 kg, no leg machines).
 - 2026-11-10: Added a 10–15 min walk after lunch.
 - 2026-11-10: Fixed weekly layout (work week Sun–Thu, gym Sun/Mon/Wed/Thu, Sat run, steps target). Calories unchanged: no 2-week weight trend yet.
