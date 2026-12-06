@@ -21,13 +21,13 @@
 - Training history: 4 years weightlifting. 2-month break, back for the last ~1.5 months on a body-part ("bro") split + running 2x/week — inconsistent in both. Running: loves it, inconsistent; wants to get serious about it.
 
 ## Constraints
-- Injuries / medical conditions **(required — write "none" if none)**: recurring lower back pain, flares weekly to monthly with no clear trigger; sometimes radiates down the LEFT leg; lower-back tension after running. Cupping gives temporary relief. Not yet assessed by a professional (assessment not likely within the next month). Symptom-free as of 2026-10-30: no pain, numbness or weakness. **Leg radiation = get assessed before heavy loading or running progression.**
+- Injuries / medical conditions **(required — write "none" if none)**: LEFT FOOT injury (late Nov 2026) during a 10 km race run while sick; user thinks it is muscular, not assessed; ~70% better on 2026-12-06. Ill ~2 weeks (mid–late Nov). Also: recurring lower back pain, flares weekly to monthly with no clear trigger; sometimes radiates down the LEFT leg; lower-back tension after running. Cupping gives temporary relief. Not yet assessed by a professional (assessment not likely within the next month). Symptom-free as of 2026-10-30: no pain, numbness or weakness. **Leg radiation = get assessed before heavy loading or running progression.**
 - Days per week available **(required)**: 4 gym days inside the work week (Sun–Thu), gym after the 17:00 meal. Fri/Sat off work: open to a run or bodyweight cardio.
 - Minutes per session **(required)**: up to 120 stated; plan core sessions at ~75 min, extras optional
-- Equipment / location **(required)**: moving to a desert field camp (from ~end of Nov 2026). Camp gym: Smith machine, dumbbells up to ~25 kg, combined pulley/chest machine, barbells, treadmill, bike. Until the move: company office gym (temporary, not logged).
+- Equipment / location **(required)**: at the desert field camp since ~end of Nov 2026. Camp gym: Smith machine, dumbbells up to ~25 kg, combined pulley/chest machine, barbells, treadmill, bike. Until the move: company office gym (temporary, not logged).
 - Diet constraints: halal; no allergies; no current diet; not tracking calories. Occasional constipation.
 - Daily schedule: wake 07:00, work 08:00–17:00, gym in the evening after the 17:00 meal.
-- Food at camp: canteen, 3 main meals a day, different dishes. Meal times, fridge access: unknown.
+- Food at camp: canteen, 3 main meals a day, different dishes. The chef offered to prepare diet food on request (no gram-level portions). User has a coffee scale. Meal times, fridge access: unknown.
 - Food at work: can bring food from home; kitchen/food facilities available at work (second floor). Exact setup (fridge, microwave, cafeteria) to confirm.
 - Sample day (2026-11-08, training day): nothing until 13:30 (apple), skipped breakfast for a fasted weigh-in; 17:00 home-cooked fava beans; 2 homemade date biscuits; after gym: chicken breast + 2 whole-grain toast + ketchup + a little mayo. Est. ~1,300–1,600 kcal, ~70–90 g protein.
 - Night before (2026-11-07): kebab with rice + apple pie with ice cream (restaurant). Est. ~1,500–2,000 kcal for that meal.

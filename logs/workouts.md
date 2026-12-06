@@ -48,3 +48,5 @@
 | 2026-11-11 | Lower A | full session | weights not reported | — | |
 | 2026-11-12 | Upper B | skipped | — | — | gym membership expired |
 | 2026-11-14 | Easy run | skipped | — | — | |
+| ~2026-11-22 → 12-05 | — | no training | — | — | ~2 weeks ill; moved to camp |
+| late Nov 2026 | Race | 10 km run | — | — | ran while sick; left foot injured |
